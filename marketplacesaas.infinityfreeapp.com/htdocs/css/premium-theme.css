@@ -1,0 +1,389 @@
+/* Shopify-Inspired Premium Theme for Enterprise Marketplace */
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #101113 0%, #23272b 100%);
+    font-family: 'Poppins', 'Inter', 'Montserrat', Arial, sans-serif;
+    color: #e6f4ea;
+    background-attachment: fixed;
+}
+
+/* Navbar */
+.navbar, .navbar.navbar-expand-lg {
+    background: rgba(16, 17, 19, 0.98);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 2px 16px 0 rgba(0, 184, 107, 0.08);
+    border-bottom: 1px solid rgba(0,184,107,0.10);
+}
+
+.navbar .navbar-brand {
+    font-weight: 700;
+    font-size: 2rem;
+    color: #00b86b;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link, .navbar .navbar-nav .nav-link {
+    color: #e6f4ea;
+    font-weight: 500;
+    margin-right: 1rem;
+    transition: color 0.2s;
+}
+
+.navbar .nav-link:hover, .navbar .navbar-nav .nav-link.active {
+    color: #00b86b;
+}
+
+/* Hero Section */
+.jumbotron {
+    background: linear-gradient(120deg, rgba(0,184,107,0.10) 0%, rgba(16,17,19,0.95) 100%);
+    box-shadow: 0 8px 32px 0 rgba(0, 184, 107, 0.10);
+    border-radius: 24px;
+    padding: 3rem 2rem;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(6px);
+    border: 1.5px solid rgba(0,184,107,0.10);
+}
+.jumbotron h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    color: #00b86b;
+    text-shadow: 0 2px 16px rgba(0,184,107,0.10);
+}
+.jumbotron .lead {
+    font-size: 1.3rem;
+    color: #b6e9d8;
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+.btn, .btn-primary, .btn-outline-primary {
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.75rem 2rem;
+    box-shadow: 0 2px 8px 0 rgba(0, 184, 107, 0.10);
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.btn-primary {
+    background: linear-gradient(90deg, #00b86b 0%, #1de9b6 100%);
+    border: none;
+    color: #fff;
+}
+.btn-primary:hover {
+    background: linear-gradient(90deg, #1de9b6 0%, #00b86b 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px 0 rgba(0, 184, 107, 0.18);
+}
+.btn-outline-primary {
+    border: 2px solid #00b86b;
+    color: #00b86b;
+    background: transparent;
+}
+.btn-outline-primary:hover {
+    background: #00b86b;
+    color: #fff;
+}
+
+/* Section Headings */
+h2, .section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #00b86b;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 8px rgba(0, 184, 107, 0.10);
+}
+
+/* Cards */
+.card {
+    background: linear-gradient(120deg, rgba(0,184,107,0.08) 0%, rgba(16,17,19,0.95) 100%);
+    border: 1.5px solid rgba(0,184,107,0.10);
+    border-radius: 20px;
+    box-shadow: 0 4px 24px 0 rgba(0, 184, 107, 0.10);
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: #fff;
+    overflow: hidden;
+}
+.card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 32px 0 rgba(0, 184, 107, 0.18);
+    border: 1.5px solid #00b86b;
+}
+.card-title {
+    font-weight: 700;
+    color: #00b86b;
+}
+.card-text {
+    color: #e6f4ea;
+    font-size: 1.05rem;
+}
+.icon-circle {
+    background: linear-gradient(135deg, #00b86b 0%, #1de9b6 100%);
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    box-shadow: 0 2px 8px 0 rgba(0, 184, 107, 0.10);
+}
+
+/* Product Image Wrapper */
+.product-image-wrapper {
+    background: rgba(0,184,107,0.10);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px 0 rgba(0, 184, 107, 0.10);
+}
+.card-img-top {
+    border-radius: 16px 16px 0 0;
+    object-fit: cover;
+    width: 100%;
+    height: 180px;
+}
+
+/* Product Actions */
+.product-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+.action-btn {
+    background: linear-gradient(90deg, #00b86b 0%, #1de9b6 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 1.1rem;
+    transition: background 0.2s, color 0.2s;
+}
+.action-btn:hover {
+    background: #00b86b;
+    color: #fff;
+}
+
+/* Badges */
+.badge-top, .badge-new {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: linear-gradient(90deg, #00b86b 0%, #1de9b6 100%);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 6px 16px;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 8px 0 rgba(0, 184, 107, 0.10);
+}
+.badge-new {
+    background: linear-gradient(90deg, #1de9b6 0%, #00b86b 100%);
+}
+
+/* Footer */
+footer, .footer {
+    background: #101113;
+    color: #b6e9d8;
+    padding: 2rem 0 1rem 0;
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    box-shadow: 0 -2px 16px 0 rgba(0, 184, 107, 0.10);
+    margin-top: 3rem;
+}
+footer a, .footer a {
+    color: #00b86b;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+footer a:hover, .footer a:focus {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Section Spacing */
+section {
+    margin-bottom: 3rem;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    .jumbotron h1 {
+        font-size: 2.2rem;
+    }
+    h2, .section-title {
+        font-size: 1.5rem;
+    }
+    .card-img-top {
+        height: 120px;
+    }
+}
+
+.rating {
+    color: #ffd700;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.25rem;
+}
+.rating-count {
+    color: #b6e9d8;
+    font-size: 0.98rem;
+    margin-left: 0.5rem;
+}
+.company-badge {
+    background: rgba(0,184,107,0.12);
+    color: #00b86b;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 2px 10px;
+    font-size: 0.98rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Review Section Styling */
+.review-item {
+    background: rgba(255,255,255,0.03);
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 2px 8px 0 rgba(0,184,107,0.06);
+}
+.review-author {
+    color: #00b86b;
+    font-weight: 700;
+    font-size: 1.08rem;
+    margin-bottom: 0.2rem;
+}
+.review-rating {
+    color: #ffd700;
+    font-size: 1.1rem;
+    margin-bottom: 0.1rem;
+}
+.review-date {
+    color: #b6e9d8;
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+}
+.review-text {
+    color: #f4f6fa;
+    font-size: 1.05rem;
+    margin-top: 0.2rem;
+}
+
+/* Fix for product card bottom text overlap */
+.card .rating, .card .rating-count, .card .company-badge {
+    margin-bottom: 0.3rem;
+}
+.card .product-price {
+    color: #1de9b6;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Dropdown Menu Styling - Global Fix */
+.dropdown-menu {
+    background: #101113 !important;
+    border: 1px solid #00b86b !important;
+    box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.3) !important;
+    border-radius: 10px;
+    padding: 8px 0 !important;
+    z-index: 10000 !important;
+    position: absolute !important;
+    top: 100% !important;
+    display: none;
+    min-width: 220px !important;
+    transition: opacity 0.15s ease-in-out !important;
+    opacity: 0;
+}
+
+.dropdown-menu.show {
+    display: block !important;
+    opacity: 1;
+}
+
+/* Ensure navbar stays on top */
+.navbar, 
+.navbar.navbar-expand-lg,
+.navbar-collapse,
+.navbar .nav-item.dropdown {
+    position: relative !important;
+    z-index: 9999 !important;
+}
+
+.dropdown-item {
+    color: #e6f4ea !important;
+    padding: 10px 20px !important;
+    transition: all 0.15s ease;
+    display: block;
+    text-decoration: none;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    cursor: pointer;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: rgba(0, 184, 107, 0.2) !important;
+    color: #00b86b !important;
+    text-decoration: none;
+    transform: translateX(5px);
+}
+
+.dropdown-toggle::after {
+    border-top-color: #00b86b;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+}
+
+.dropdown-divider {
+    border-top: 1px solid rgba(0, 184, 107, 0.15);
+    margin: 0.5rem 0;
+}
+
+/* Add this to ensure there's a hover area between link and dropdown */
+.nav-item.dropdown::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background: transparent;
+    z-index: 9998;
+}
+
+/* Additional hover helper to make dropdown more accessible */
+.navbar .nav-item.dropdown:hover .dropdown-menu,
+.dropdown-menu:hover {
+    display: block !important;
+    opacity: 1;
+}
+
+/* Company filter tag styling */
+.company-filter-tag {
+    display: inline-block;
+    background: rgba(0, 184, 107, 0.15);
+    color: #00b86b;
+    border-radius: 20px;
+    padding: 0.35rem 1rem;
+    margin: 0.25rem;
+    font-weight: 600;
+    box-shadow: 0 2px 6px 0 rgba(0, 184, 107, 0.1);
+}
+
+.company-filter-tag.active {
+    background: linear-gradient(90deg, #00b86b 0%, #1de9b6 100%);
+    color: #fff;
+} 

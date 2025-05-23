@@ -1,0 +1,17 @@
+# Admin Portal settings
+Options -Indexes
+DirectoryIndex index.php
+
+# Prevent direct access to specific files
+<FilesMatch "(admin_init\.php|admin_header\.php|admin_footer\.php)$">
+  Order deny,allow
+  Deny from all
+</FilesMatch>
+
+# Ensure PHP errors don't display in production
+php_flag display_errors Off
+
+# Security Headers
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set X-XSS-Protection "1; mode=block" 

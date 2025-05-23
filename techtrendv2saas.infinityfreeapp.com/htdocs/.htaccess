@@ -1,0 +1,72 @@
+# Apache configuration file for TechTrend Innovations
+# Enable PHP error reporting
+php_flag display_errors Off
+php_value error_reporting E_ALL
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Set base directory
+RewriteBase /
+
+# Handle page not found errors
+ErrorDocument 404 /index.php
+
+# Redirect to proper path if URL is wrong - fix common mistakes
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Handle product details page
+RewriteRule ^products/([0-9]+)$ products/product.php?id=$1 [L,QSA]
+
+# Handle login when accessed from subdirectories
+RewriteRule ^products/login\.php$ login.php [R=301,L]
+RewriteRule ^products/logout\.php$ logout.php [R=301,L]
+RewriteRule ^products/register\.php$ register.php [R=301,L]
+
+# Block access to .env file
+<Files .env>
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Block access to configuration files
+<FilesMatch "^\.">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Environment variables for application configuration
+# Uncomment and customize these for production deployment
+
+# Application Environment
+# SetEnv APP_ENV production
+
+# Site Information
+# SetEnv SITE_TITLE "TechTrend Innovations"
+# SetEnv SITE_EMAIL "info@techtrend.com"
+
+# URLs Configuration
+# SetEnv BASE_URL https://techtrend.example.com
+# SetEnv MARKETPLACE_URL https://marketplace.example.com
+# SetEnv COMPANY_B_URL https://datasphere.example.com
+# SetEnv COMPANY_C_URL https://cloudpeak.example.com
+
+# Database Settings
+# SetEnv DB_HOST db.example.com
+# SetEnv DB_NAME techtrend_db
+# SetEnv DB_USER db_user
+# SetEnv DB_PASS secure_password
+# SetEnv DB_PORT 3306
+
+# Feature Toggles
+# SetEnv ENABLE_REVIEWS true
+# SetEnv MAINTENANCE_MODE false
+
+# Security Headers
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set X-XSS-Protection "1; mode=block"
+
+# Prevent directory listing
+Options -Indexes 

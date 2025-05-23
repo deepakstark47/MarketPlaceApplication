@@ -1,0 +1,254 @@
+/**
+ * Third-party Vendor Section CSS - Cyberpunk Theme
+ * Matches the Facebook Marketplace cyberpunk styling for homepage integration
+ */
+.third-party-section {
+  background-color: #0B0E17;
+  border-radius: 15px;
+  margin: 60px 0;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.third-party-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(0, 255, 255, 0.05) 0%, transparent 30%),
+    radial-gradient(circle at 90% 80%, rgba(255, 0, 127, 0.05) 0%, transparent 30%),
+    linear-gradient(to bottom, #0B0E17, #151A26);
+  z-index: 1;
+}
+
+.third-party-section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(to right, rgba(0, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.third-party-content {
+  position: relative;
+  z-index: 3;
+  padding: 50px;
+  color: #fff;
+}
+
+.third-party-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, #00FFFF, #FF00FF);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.third-party-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 30px;
+  max-width: 800px;
+}
+
+.third-party-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.tp-button {
+  display: inline-block;
+  padding: 15px 35px;
+  background-color: transparent;
+  border: 2px solid #00FFFF;
+  border-radius: 30px;
+  color: #00FFFF;
+  font-weight: 600;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+.tp-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 255, 255, 0.2),
+    transparent
+  );
+  transition: 0.5s;
+}
+
+.tp-button:hover {
+  background-color: #00FFFF;
+  color: #0B0E17;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.7);
+  transform: translateY(-3px);
+}
+
+.tp-button:hover::before {
+  left: 100%;
+}
+
+.tp-button-facebook {
+  border-color: #FF007F;
+  color: #FF007F;
+  box-shadow: 0 0 10px rgba(255, 0, 127, 0.3);
+}
+
+.tp-button-facebook:hover {
+  background-color: #FF007F;
+  color: #0B0E17;
+  box-shadow: 0 0 20px rgba(255, 0, 127, 0.7);
+}
+
+.tp-button i {
+  margin-right: 10px;
+}
+
+.third-party-image {
+  position: relative;
+  height: 100%;
+  min-height: 350px;
+  background-image: url('../images/facebook-marketplace.svg');
+  background-size: cover;
+  background-position: center;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.third-party-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to right, rgba(11, 14, 23, 0.9), rgba(11, 14, 23, 0));
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.third-party-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, transparent 65%, #00FFFF 120%);
+  mix-blend-mode: overlay;
+  opacity: 0.3;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.third-party-badge {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 1rem;
+  z-index: 5;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Glow effect for the section */
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.3), 0 0 10px rgba(0, 255, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5), 0 0 30px rgba(0, 255, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.3), 0 0 10px rgba(0, 255, 255, 0.2);
+  }
+}
+
+.third-party-section {
+  animation: glow 4s infinite;
+}
+
+/* Responsive styles */
+@media (max-width: 991px) {
+  .third-party-image {
+    min-height: 250px;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 15px;
+  }
+  
+  .third-party-image::before, 
+  .third-party-image::after {
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 15px;
+  }
+  
+  .third-party-content {
+    padding: 40px 30px;
+  }
+  
+  .third-party-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .third-party-content {
+    padding: 30px 20px;
+  }
+  
+  .third-party-title {
+    font-size: 2rem;
+  }
+  
+  .third-party-badge {
+    top: 15px;
+    right: 15px;
+    padding: 8px 15px;
+    font-size: 0.8rem;
+  }
+  
+  .tp-button {
+    width: 100%;
+    text-align: center;
+    padding: 12px 20px;
+  }
+} 

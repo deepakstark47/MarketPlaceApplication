@@ -1,0 +1,266 @@
+/**
+ * Enterprise Marketplace - Responsive Fixes
+ * This file contains additional CSS fixes for responsive layout issues
+ */
+
+/* Base responsive container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+  overflow-x: hidden;
+}
+
+/* Fix for horizontal overflow */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Fix for tables on small screens */
+.table-responsive {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Fix for navbar on small screens */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+  
+  .navbar-brand {
+    max-width: 70%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* Improved grid spacing for small screens */
+@media (max-width: 767.98px) {
+  .row {
+    margin-right: -10px;
+    margin-left: -10px;
+  }
+  
+  .col, .col-1, .col-2, .col-3, .col-4, .col-5, .col-6, 
+  .col-7, .col-8, .col-9, .col-10, .col-11, .col-12, 
+  .col-sm, .col-sm-1, .col-sm-2, .col-sm-3, .col-sm-4, 
+  .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, 
+  .col-sm-10, .col-sm-11, .col-sm-12, .col-md, .col-md-1, 
+  .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, 
+  .col-md-7, .col-md-8, .col-md-9, .col-md-10, .col-md-11, 
+  .col-md-12 {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  
+  /* Improve spacing in cards */
+  .card {
+    margin-bottom: 20px;
+  }
+  
+  .card-body {
+    padding: 15px;
+  }
+  
+  /* Adjust button sizes */
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Adjust heading sizes */
+  h1, .h1 {
+    font-size: 1.8rem;
+  }
+  
+  h2, .h2 {
+    font-size: 1.6rem;
+  }
+  
+  h3, .h3 {
+    font-size: 1.4rem;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 575.98px) {
+  /* Further reduced paddings */
+  .container {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  
+  .card-body {
+    padding: 12px;
+  }
+  
+  /* Single column layout for better readability */
+  .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  
+  /* Smaller headings */
+  h1, .h1 {
+    font-size: 1.6rem;
+  }
+  
+  h2, .h2 {
+    font-size: 1.4rem;
+  }
+  
+  h3, .h3 {
+    font-size: 1.2rem;
+  }
+  
+  p {
+    font-size: 0.9rem;
+  }
+  
+  /* Adjust form controls */
+  .form-control {
+    font-size: 0.9rem;
+  }
+  
+  /* Adjust button text for better mobile fit */
+  .btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+  
+  /* Better navbar toggle appearance */
+  .navbar-toggler {
+    padding: 0.25rem 0.5rem;
+    font-size: 1rem;
+  }
+}
+
+/* Fix for device orientation changes */
+@media screen and (orientation: portrait) {
+  .jumbotron {
+    padding: 2rem 1rem;
+  }
+}
+
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  .jumbotron {
+    padding: 1rem;
+  }
+  
+  .navbar-collapse {
+    max-height: 200px;
+    overflow-y: auto;
+  }
+}
+
+/* Fix for third party vendor section */
+.third-party-section {
+  flex-direction: row;
+}
+
+@media (max-width: 767.98px) {
+  .third-party-section {
+    flex-direction: column;
+  }
+  
+  .third-party-image {
+    min-height: 200px;
+  }
+}
+
+/* Improved display for banner elements */
+.banner-content {
+  padding: 2rem;
+}
+
+@media (max-width: 767.98px) {
+  .banner-content {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .banner-content {
+    padding: 1rem;
+  }
+}
+
+/* Fix for footer on small screens */
+@media (max-width: 767.98px) {
+  footer .col-md-3 {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Improved card layouts for all screens */
+.card-deck {
+  display: flex;
+  flex-flow: row wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.card-deck .card {
+  flex: 1 0 0%;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  margin-left: 15px;
+}
+
+@media (max-width: 767.98px) {
+  .card-deck {
+    display: block;
+    margin-right: 0;
+    margin-left: 0;
+  }
+  
+  .card-deck .card {
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+
+/* Fix for multi-column layouts becoming too narrow */
+@media (max-width: 1199.98px) {
+  .col-lg-3 {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .col-lg-3 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .col-lg-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Ensure AOS animations don't break layout on small screens */
+@media (max-width: 767.98px) {
+  [data-aos] {
+    opacity: 1 !important;
+    transform: translate(0) scale(1) !important;
+  }
+} 

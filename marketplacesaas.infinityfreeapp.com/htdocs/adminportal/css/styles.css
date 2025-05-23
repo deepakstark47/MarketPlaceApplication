@@ -1,0 +1,269 @@
+/* Custom styles for the Marketplace Admin Portal */
+
+/* Core SB Admin styles */
+.sb-nav-fixed {
+    padding-top: 56px;
+}
+
+.sb-nav-fixed .sb-topnav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1030;
+    height: 56px;
+}
+
+#layoutSidenav {
+    display: flex;
+}
+
+#layoutSidenav #layoutSidenav_nav {
+    flex-basis: 525px;
+    flex-shrink: 0;
+    transition: transform 0.15s ease-in-out;
+    z-index: 1038;
+    position: fixed;
+    left: 0;
+    top: 56px;
+    bottom: 0;
+    width: 525px;
+    height: calc(100vh - 56px);
+}
+
+#layoutSidenav #layoutSidenav_content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    flex-grow: 1;
+    min-height: 56px;
+    margin-left: 525px;
+    transition: margin 0.15s ease-in-out;
+}
+
+.sb-sidenav-toggled #layoutSidenav #layoutSidenav_nav {
+    transform: translateX(-525px);
+}
+
+.sb-sidenav-toggled #layoutSidenav #layoutSidenav_content {
+    margin-left: 0;
+}
+
+@media (max-width: 991.98px) {
+    #layoutSidenav #layoutSidenav_nav {
+        transform: translateX(-525px);
+    }
+    #layoutSidenav #layoutSidenav_content {
+        margin-left: 0;
+    }
+    .sb-sidenav-toggled #layoutSidenav #layoutSidenav_nav {
+        transform: translateX(0);
+    }
+    .sb-sidenav-toggled #layoutSidenav #layoutSidenav_content {
+        margin-left: 525px;
+    }
+}
+
+.sb-sidenav {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex-wrap: nowrap;
+    overflow-y: auto;
+}
+
+.sb-sidenav .sb-sidenav-menu {
+    flex-grow: 1;
+    padding-top: 1rem;
+}
+
+.sb-sidenav .sb-sidenav-menu .nav {
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+.sb-sidenav .sb-sidenav-menu .nav .sb-sidenav-menu-heading {
+    padding: 1.25rem 1rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #adb5bd;
+}
+
+.sb-sidenav .sb-sidenav-menu .nav .nav-link {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.sb-sidenav .sb-sidenav-menu .nav .nav-link .sb-nav-link-icon {
+    font-size: 0.9rem;
+    margin-right: 0.5rem;
+    width: 1.25rem;
+    text-align: center;
+}
+
+.sb-sidenav .sb-sidenav-footer {
+    padding: 0.75rem;
+    flex-shrink: 0;
+}
+
+.sb-sidenav-light {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.sb-sidenav-light .sb-sidenav-menu .nav-link {
+    color: #495057;
+}
+
+.sb-sidenav-light .sb-sidenav-menu .nav-link:hover,
+.sb-sidenav-light .sb-sidenav-menu .nav-link.active {
+    color: #4e73df;
+    font-weight: 500;
+}
+
+.sb-sidenav-light .sb-sidenav-menu .sb-sidenav-menu-heading {
+    color: #adb5bd;
+}
+
+.sb-sidenav-light .sb-sidenav-footer {
+    background-color: #e9ecef;
+}
+
+/* Hamburger menu button */
+.menu-toggle {
+    margin-right: 1rem;
+    color: white;
+    border: none;
+    background: transparent;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Dashboard cards */
+.border-left-primary {
+    border-left: .25rem solid #4e73df !important;
+}
+
+.border-left-success {
+    border-left: .25rem solid #1cc88a !important;
+}
+
+.border-left-info {
+    border-left: .25rem solid #36b9cc !important;
+}
+
+.border-left-warning {
+    border-left: .25rem solid #f6c23e !important;
+}
+
+.border-left-danger {
+    border-left: .25rem solid #e74a3b !important;
+}
+
+.text-xs {
+    font-size: .7rem;
+}
+
+.text-gray-300 {
+    color: #dddfeb!important;
+}
+
+.text-gray-800 {
+    color: #5a5c69!important;
+}
+
+/* Sidebar styling */
+.sidebar {
+    box-shadow: 0 .15rem 1.75rem 0 rgba(58,59,69,.15);
+}
+
+.sidebar .nav-link {
+    color: #555;
+    padding: 0.5rem 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.sidebar .nav-link:hover {
+    color: #4e73df;
+    background-color: #f8f9fc;
+}
+
+.sidebar .nav-link.active {
+    color: #4e73df;
+    font-weight: 500;
+    background-color: #f8f9fc;
+}
+
+.sidebar .nav-link i {
+    color: #777;
+}
+
+.sidebar .nav-link.active i {
+    color: #4e73df;
+}
+
+/* Product cards */
+.product-card {
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+}
+
+/* Table styling */
+.table td, .table th {
+    vertical-align: middle;
+}
+
+/* Login page */
+.login-form {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* Charts */
+.chart-pie {
+    height: 20rem;
+}
+
+/* Circle color indicators */
+.bi-circle-fill {
+    font-size: 0.75rem;
+    margin-right: 0.25rem;
+}
+
+/* Text color classes for companies */
+.text-company-a {
+    color: #4e73df;
+}
+
+.text-company-b {
+    color: #1cc88a;
+}
+
+.text-company-c {
+    color: #36b9cc;
+}
+
+/* Image thumbnails in tables */
+.table img {
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Modal styling */
+.modal-header {
+    background-color: #f8f9fc;
+}
+
+/* Form styling */
+textarea.form-control {
+    resize: vertical;
+} 

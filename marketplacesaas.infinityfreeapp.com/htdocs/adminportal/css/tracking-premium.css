@@ -1,0 +1,412 @@
+/* Premium Netflix-Inspired Tracking Dashboard - Luxury Theme */
+
+:root {
+    --netflix-red: #e50914;
+    --netflix-dark-red: #b81d24;
+    --netflix-black: #141414;
+    --netflix-dark-gray: #181818;
+    --netflix-gray: #303030;
+    --netflix-light-gray: #6d6d6d;
+    --netflix-hover: #e5091480;
+    --card-gradient: linear-gradient(135deg, #1a1a1a 0%, #222222 100%);
+}
+
+/* Base layout styles */
+body.premium-tracking {
+    background-color: var(--netflix-black);
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.premium-container {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header with gradient */
+.premium-header {
+    background: linear-gradient(to right, var(--netflix-dark-red), var(--netflix-red));
+    color: white;
+    padding: 20px 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.premium-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.premium-header .premium-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Premium navigation */
+.premium-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.premium-nav .brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.premium-nav .brand img {
+    height: 40px;
+}
+
+.premium-nav .brand h2 {
+    color: var(--netflix-red);
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Period selector */
+.period-selector {
+    background-color: var(--netflix-gray);
+    border-radius: 5px;
+    display: inline-flex;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.period-selector a {
+    padding: 12px 20px;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: 500;
+    border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+.period-selector a:last-child {
+    border-right: none;
+}
+
+.period-selector a.active {
+    background-color: var(--netflix-red);
+    color: white;
+}
+
+.period-selector a:hover:not(.active) {
+    background-color: rgba(229, 9, 20, 0.2);
+}
+
+/* Stat cards */
+.stat-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: var(--card-gradient);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background-color: var(--netflix-red);
+}
+
+.stat-card h3 {
+    color: #999;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.stat-card .value {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+    color: white;
+}
+
+.stat-card .period {
+    color: var(--netflix-light-gray);
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.stat-card .icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 30px;
+    opacity: 0.2;
+    color: var(--netflix-red);
+}
+
+/* Data tables */
+.data-panel {
+    background-color: var(--netflix-dark-gray);
+    border-radius: 10px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.data-panel .panel-header {
+    background-color: var(--netflix-gray);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.data-panel .panel-header h3 {
+    margin: 0;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.data-panel .panel-header h3 i {
+    color: var(--netflix-red);
+}
+
+.data-panel .panel-body {
+    padding: 5px;
+}
+
+/* Custom premium table styling */
+.premium-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.premium-table th {
+    background-color: rgba(0,0,0,0.2);
+    color: #999;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--netflix-gray);
+}
+
+.premium-table td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    color: #e6e6e6;
+    font-size: 14px;
+}
+
+.premium-table tr:hover td {
+    background-color: rgba(255,255,255,0.03);
+}
+
+.premium-table tr:last-child td {
+    border-bottom: none;
+}
+
+.premium-table .text-muted {
+    color: var(--netflix-light-gray);
+}
+
+/* Progress bars for percentages */
+.progress-thin {
+    height: 4px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 4px;
+    margin-top: 6px;
+    overflow: hidden;
+}
+
+.progress-thin .progress-bar {
+    height: 100%;
+    background-color: var(--netflix-red);
+    border-radius: 4px;
+}
+
+/* Premium button styling */
+.premium-btn {
+    background-color: var(--netflix-red);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.premium-btn:hover {
+    background-color: var(--netflix-dark-red);
+    color: white;
+    text-decoration: none;
+}
+
+.premium-btn-outline {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 4px;
+    padding: 9px 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.premium-btn-outline:hover {
+    border-color: var(--netflix-red);
+    color: var(--netflix-red);
+    text-decoration: none;
+}
+
+/* Recent activity styling */
+.activity-item {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex;
+    align-items: center;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-item .time {
+    width: 120px;
+    color: var(--netflix-light-gray);
+    font-size: 13px;
+}
+
+.activity-item .activity-user {
+    flex: 1;
+    min-width: 0;
+}
+
+.activity-item .activity-user a {
+    color: var(--netflix-red);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.activity-item .activity-user a:hover {
+    text-decoration: underline;
+}
+
+.activity-item .activity-company {
+    width: 150px;
+    color: #fff;
+}
+
+.activity-item .activity-page {
+    width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #e6e6e6;
+}
+
+.activity-item .activity-product {
+    width: 200px;
+    text-align: right;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .stat-cards {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 992px) {
+    .activity-item .activity-product,
+    .activity-item .activity-company {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .premium-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .premium-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .period-selector {
+        width: 100%;
+        display: flex;
+    }
+    
+    .period-selector a {
+        flex: 1;
+        text-align: center;
+    }
+    
+    .stat-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .activity-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .activity-item .time,
+    .activity-item .activity-user,
+    .activity-item .activity-page {
+        width: 100%;
+    }
+} 

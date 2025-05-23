@@ -1,0 +1,206 @@
+/**
+ * Facebook-themed CSS for the Facebook Products page
+ */
+:root {
+    --fb-primary: #4267B2;
+    --fb-secondary: #8B9DC3;
+    --fb-light: #F0F2F5;
+    --fb-text: #1c1e21;
+    --fb-btn: #1877F2;
+    --fb-btn-hover: #166FE5;
+    --fb-white: #FFFFFF;
+    --fb-border: #dddfe2;
+    --fb-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    --fb-error: #fa3e3e;
+}
+
+.fb-container {
+    background-color: var(--fb-light);
+    min-height: calc(100vh - 70px); /* Adjust based on your navbar height */
+    padding: 20px;
+}
+
+.fb-card {
+    background-color: var(--fb-white);
+    border-radius: 8px;
+    box-shadow: var(--fb-shadow);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.fb-card-header {
+    background-color: var(--fb-primary);
+    color: var(--fb-white);
+    padding: 15px 20px;
+    font-weight: bold;
+    border-bottom: 1px solid var(--fb-border);
+}
+
+.fb-card-body {
+    padding: 20px;
+}
+
+.fb-button {
+    background-color: var(--fb-btn);
+    color: var(--fb-white);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.fb-button:hover {
+    background-color: var(--fb-btn-hover);
+}
+
+.fb-button-secondary {
+    background-color: #E4E6EB;
+    color: var(--fb-text);
+}
+
+.fb-button-secondary:hover {
+    background-color: #d8dadf;
+}
+
+.fb-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--fb-border);
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.fb-input:focus {
+    outline: none;
+    border-color: var(--fb-btn);
+    box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+.fb-textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--fb-border);
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    min-height: 100px;
+    resize: vertical;
+}
+
+.fb-textarea:focus {
+    outline: none;
+    border-color: var(--fb-btn);
+    box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+.fb-error-message {
+    color: var(--fb-error);
+    font-size: 0.875rem;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+.fb-product-item {
+    display: flex;
+    margin-bottom: 20px;
+    background: var(--fb-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--fb-shadow);
+}
+
+.fb-product-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.fb-product-details {
+    padding: 15px;
+    flex: 1;
+}
+
+.fb-product-title {
+    color: var(--fb-text);
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.fb-product-description {
+    color: #606770;
+    margin-bottom: 15px;
+}
+
+.fb-product-url {
+    color: var(--fb-btn);
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.fb-product-url:hover {
+    text-decoration: underline;
+}
+
+.fb-product-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.fb-product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.fb-product-card {
+    background: var(--fb-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--fb-shadow);
+    transition: transform 0.2s;
+}
+
+.fb-product-card:hover {
+    transform: translateY(-5px);
+}
+
+.fb-product-card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.fb-product-card-body {
+    padding: 15px;
+}
+
+.fb-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    background: var(--fb-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--fb-shadow);
+}
+
+.fb-tab {
+    padding: 12px 24px;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    font-weight: 500;
+}
+
+.fb-tab.active {
+    border-bottom-color: var(--fb-btn);
+    color: var(--fb-btn);
+}
+
+.fb-tab:hover:not(.active) {
+    background-color: #f5f6f7;
+} 
